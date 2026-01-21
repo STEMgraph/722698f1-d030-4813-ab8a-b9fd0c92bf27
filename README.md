@@ -48,7 +48,19 @@ Understanding this process will help you integrate into collaborative workflows 
 
 3. **Configure Your SSH Host Alias for GitHub**
 
-   Add the following entry to your `~/.ssh/config` file:
+   Make sure, that you are familiar with the concepts of `SSH-Keys` and the `~/.ssh/config`-File.
+   If not, checkout the following exercises: 
+   - SSH-Keys: https://github.com/STEMgraph/b9e0a0a7-cce1-4d14-ae1c-5f8f57472c46
+   - SSH-Config-File: https://github.com/STEMgraph/75f53c25-f20f-4dfd-b5c4-9251c83d64be
+
+   If you have already created an SSH-Key on your machine, you may reuse it. 
+   If you need to generate a new one, use the `ssh-keygen` commmand. 
+   It will also tell you, what you new key-file is called. 
+   Alternatively you may also use the `ssh-keygen -f <your choice of name>` to generate a file with a specific name. 
+   Here you need to keep in mind, that you probably want to store it in `~/.ssh/` which then also needs to be part of the file-name.
+   Let's assume, for this exercise, that you stored your key in `~/.ssh/id_ed25519_github` and `~/.ssh/id_ed25519_github.pub` accordingly. 
+
+   Add the following entry to your `~/.ssh/config` file with your favorite text-editor (which is just a fancy way of saying: Use `vim`):
 
    ```ssh-config
    Host github
@@ -59,6 +71,15 @@ Understanding this process will help you integrate into collaborative workflows 
 
    Replace the `IdentityFile` with the name of your actual GitHub SSH key if you use a different one.
    You can now refer to GitHub as just `github` in your Git remote URLs.
+
+   In order for Github to know, that you are allowed to access your repositories by using this SSH-key, you have to install the `.pub` part of the key-pair into your user-account. 
+
+   Run the `cat` command and print your `.pub` file to the terminal. 
+   Mark the whole content of the file and copy it into your clipboard. 
+   Open a browser and navigate to: https://github.com/settings/keys
+
+   Click the button `New SSH key`. 
+   Paste the copied public-key into the dialog-box and save it!
 
 4. **Clone the Repository to Your Local Machine**
 
