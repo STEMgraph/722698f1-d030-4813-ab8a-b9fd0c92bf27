@@ -2,7 +2,7 @@
 {
   "id": "722698f1-d030-4813-ab8a-b9fd0c92bf27",
   "teaches": "Git: Using GitHub as a Remote",
-  "depends_on": ["650920e2-edbe-4dc5-8a0c-96e7d76344e3","75f53c25-f20f-4dfd-b5c4-9251c83d64be"],
+  "depends_on": ["650920e2-edbe-4dc5-8a0c-96e7d76344e3","75f53c25-f20f-4dfd-b5c4-9251c83d64be","b9e0a0a7-cce1-4d14-ae1c-5f8f57472c46"],
   "author": "Stephan Bökelmann",
   "first_used": "2025-04-12",
   "keywords": ["git", "remote", "github", "push", "clone", "ssh config"]
